@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML + CSS Practice Tasks</title>
+
+    <!-- Task 7: Internal CSS -->
+    <style>
+        body {
+            background-color: #f0f0f0;
+        }
+        h1, h2, h3 {
+            color: darkblue;
+        }
+        p {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Task 8: Navigation Menu */
+        .nav ul {
+            list-style: none;
+            padding: 10px;
+            background: #333;
+            display: flex;
+            gap: 20px;
+        }
+        .nav ul li {
+            color: white;
+            cursor: pointer;
+        }
+
+        /* Task 9: Image Gallery */
+        .gallery img {
+            width: 150px;
+            height: 100px;
+            margin: 10px;
+        }
+
+        /* Task 10: Styled Table */
+        .styled-table {
+            border-collapse: collapse;
+            width: 50%;
+        }
+        .styled-table th {
+            background: lightblue;
+            border: 1px solid black;
+            padding: 8px;
+        }
+        .styled-table td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        /* Task 11: CSS Classes */
+        .green-text {
+            color: green;
+        }
+        .blue-text {
+            color: blue;
+        }
+
+        /* Task 12: Box Model */
+        .box {
+            margin: 20px;
+            padding: 15px;
+            border: 2px solid black;
+            background: #ddd;
+        }
+
+        /* Task 13: Profile Card */
+        .profile-card {
+            width: 250px;
+            border: 2px solid black;
+            padding: 10px;
+            background: white;
+        }
+        .profile-card img {
+            width: 100%;
+        }
+
+        /* Task 14: Nested List Colors */
+        .countries { color: red; }
+        .provinces { color: green; }
+        .cities { color: blue; }
+
+        /* Task 15: Page Layout */
+        header, footer, main {
+            padding: 15px;
+            margin: 10px 0;
+        }
+        header {
+            background: lightblue;
+        }
+        main {
+            background: white;
+        }
+        footer {
+            background: lightgray;
+        }
+
+        /* Task 16: Alternating Table Rows */
+        .alt-table tr:nth-child(even) {
+            background: #eaeaea;
+        }
+
+        /* Task 17: Product Showcase */
+        .products {
+            display: flex;
+            gap: 20px;
+        }
+        .product {
+            border: 2px solid black;
+            padding: 10px;
+            width: 180px;
+            background: white;
+        }
+        .product img {
+            width: 100%;
+            height: 120px;
+        }
+
+        /* Task 18: Ordered List Styling */
+        .level1 {
+            font-size: 20px;
+            list-style-type: upper-roman;
+        }
+        .level2 {
+            font-size: 18px;
+            list-style-type: upper-alpha;
+        }
+        .level3 {
+            font-size: 16px;
+            list-style-type: decimal;
+        }
+
+        /* Task 20: About Me (Internal CSS part) */
+        .about-me {
+            background: #fff;
+            padding: 15px;
+            border: 2px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+<!-- ======================= -->
+<!-- Task 1: Basic Webpage -->
+<!-- ======================= -->
+<h1>My First Webpage</h1>
+<p>This is a simple webpage with a heading and a paragraph.</p>
+
+<!-- ======================= -->
+<!-- Task 2: Add Images -->
+<!-- ======================= -->
+<h2>Task 2: Images</h2>
+<img src="image1.jpg" alt="First Image" width="200" height="150">
+<img src="image2.jpg" alt="Second Image" width="200" height="150">
+<img src="image3.jpg" alt="Third Image" width="200" height="150">
+
+<!-- ======================= -->
+<!-- Task 3: Unordered List -->
+<!-- ======================= -->
+<h2>My Favorite Foods</h2>
+<ul>
+    <li>Pizza</li>
+    <li>Biryani</li>
+    <li>Burger</li>
+    <li>Pasta</li>
+    <li>Tacos</li>
+    <li>Ice Cream</li>
+</ul>
+
+<!-- ======================= -->
+<!-- Task 4: Ordered List -->
+<!-- ======================= -->
+<h2>Top Programming Languages</h2>
+<ol>
+    <li>JavaScript</li>
+    <li>Python</li>
+    <li>Java</li>
+    <li>C++</li>
+    <li>PHP</li>
+</ol>
+
+<!-- ======================= -->
+<!-- Task 5: Simple Table -->
+<!-- ======================= -->
+<h2>Simple Table</h2>
+<table border="1" cellpadding="5">
+    <tr><th>Name</th><th>Favorite Hobby</th></tr>
+    <tr><td>Ali</td><td>Football</td></tr>
+    <tr><td>Sara</td><td>Painting</td></tr>
+    <tr><td>Ahmed</td><td>Gaming</td></tr>
+    <tr><td>Zoya</td><td>Reading</td></tr>
+</table>
+
+<!-- ======================= -->
+<!-- Task 6: Inline CSS -->
+<!-- ======================= -->
+<p style="color:red; font-size:20px; background:yellow;">
+    This paragraph uses inline CSS style.
+</p>
+
+<!-- ======================= -->
+<!-- Task 8: Navigation Menu -->
+<!-- ======================= -->
+<h2>Navigation Menu</h2>
+<div class="nav">
+    <ul>
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+    </ul>
+</div>
+
+<!-- ======================= -->
+<!-- Task 9: Image Gallery -->
+<!-- ======================= -->
+<h2>Image Gallery</h2>
+<div class="gallery">
+    <img src="img1.jpg">
+    <img src="img2.jpg"><br>
+    <img src="img3.jpg">
+    <img src="img4.jpg">
+</div>
+
+<!-- ======================= -->
+<!-- Task 10: Styled Table -->
+<!-- ======================= -->
+<h2>Styled Table</h2>
+<table class="styled-table">
+    <tr><th>Name</th><th>Age</th><th>City</th></tr>
+    <tr><td>A</td><td>20</td><td>Karachi</td></tr>
+    <tr><td>B</td><td>21</td><td>Lahore</td></tr>
+    <tr><td>C</td><td>22</td><td>Islamabad</td></tr>
+    <tr><td>D</td><td>23</td><td>Quetta</td></tr>
+    <tr><td>E</td><td>24</td><td>Peshawar</td></tr>
+</table>
+
+<!-- ======================= -->
+<!-- Task 11: CSS Classes -->
+<!-- ======================= -->
+<p class="green-text">This paragraph is green.</p>
+<p class="blue-text">This paragraph is blue.</p>
+
+<!-- ======================= -->
+<!-- Task 12: Box Model -->
+<!-- ======================= -->
+<div class="box">
+    This is a box model example.
+</div>
+
+<!-- ======================= -->
+<!-- Task 13: Profile Card -->
+<!-- ======================= -->
+<h2>Profile Card</h2>
+<div class="profile-card">
+    <img src="profile.jpg" alt="Profile">
+    <h3>John Doe</h3>
+    <p>Web developer and designer.</p>
+</div>
+
+<!-- ======================= -->
+<!-- Task 14: Nested List -->
+<!-- ======================= -->
+<h2>Nested List</h2>
+<ul class="countries">
+    <li>Pakistan
+        <ul class="provinces">
+            <li>Sindh
+                <ul class="cities">
+                    <li>Karachi</li>
+                    <li>Hyderabad</li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>
+
+<!-- ======================= -->
+<!-- Task 15: Page Layout -->
+<!-- ======================= -->
+<header>Header Section</header>
+<main>Main Content Section</main>
+<footer>Footer Section</footer>
+
+<!-- ======================= -->
+<!-- Task 16: Alternating Row Colors -->
+<!-- ======================= -->
+<h2>Alternating Table Rows</h2>
+<table class="alt-table" border="1" cellpadding="5">
+    <tr><td>Row 1</td></tr>
+    <tr><td>Row 2</td></tr>
+    <tr><td>Row 3</td></tr>
+    <tr><td>Row 4</td></tr>
+    <tr><td>Row 5</td></tr>
+    <tr><td>Row 6</td></tr>
+    <tr><td>Row 7</td></tr>
+    <tr><td>Row 8</td></tr>
+</table>
+
+<!-- ======================= -->
+<!-- Task 17: Product Showcase -->
+<!-- ======================= -->
+<h2>Product Showcase</h2>
+<div class="products">
+    <div class="product">
+        <img src="p1.jpg">
+        <h4>Product 1</h4>
+        <p>$10</p>
+    </div>
+    <div class="product">
+        <img src="p2.jpg">
+        <h4>Product 2</h4>
+        <p>$20</p>
+    </div>
+    <div class="product">
+        <img src="p3.jpg">
+        <h4>Product 3</h4>
+        <p>$30</p>
+    </div>
+</div>
+
+<!-- ======================= -->
+<!-- Task 18: Nested Ordered List -->
+<!-- ======================= -->
+<h2>Nested Ordered List</h2>
+<ol class="level1">
+    <li>Level 1
+        <ol class="level2">
+            <li>Level 2
+                <ol class="level3">
+                    <li>Level 3</li>
+                </ol>
+            </li>
+        </ol>
+    </li>
+</ol>
+
+<!-- ======================= -->
+<!-- Task 19: Simple Form -->
+<!-- ======================= -->
+<h2>Simple Form</h2>
+<form>
+    <label>Name:</label>
+    <input type="text"><br><br>
+    <label>Email:</label>
+    <input type="email"><br><br>
+    <button type="submit">Submit</button>
+</form>
+
+<h2>About Me</h2>
+<div class="about-me">
+    <h3 style="color:purple;">John Doe</h3> <!-- inline CSS -->
+    <img src="me.jpg" width="200">
+    <p>I am a student learning web development.</p>
+    <p style="background:yellow;">I enjoy coding and designing websites.</p>
+    <ul>
+        <li>Reading</li>
+        <li>Coding</li>
+        <li>Traveling</li>
+    </ul>
+</div>
+
+</body>
+</html>
